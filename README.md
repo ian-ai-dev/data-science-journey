@@ -1,4 +1,4 @@
-### Data Science Journey
+# Data Science Journey
 
 This is a structured record of my self-directed learning in data science, following the Python Data Science Handbook and other related resources. Topics covered include NumPy, pandas, IPython tools, and math foundations. Actively updated during study periods.
 
@@ -9,40 +9,40 @@ This is a structured record of my self-directed learning in data science, follow
 - Create a public record for my growth as a data scientist
 
   ## What You'll Find
-  # Numpy
+  ### Numpy
   - Array operation (lots of them)
   - Broadcasting
   - Indexing and slicing
   - Vectorized computation
   - Statistical analysis exercises
  
-  # Pandas
+  ### Pandas
   Coming soon...
 
-  # Ipython tools
+  ### Ipython tools
   - Jupyter notebook workflows
   - Useful upython tools like magic commands and shortcuts
   - interactive computing
  
-  # Practical Data Science
+  ### Practical Data Science
   -  Exploratory analysis
   -  Data cleaning Projects
   -  Machine learning exercises
   -  Kaggle practice notebooks
  
-  # Mathematics for Data science
+  ### Mathematics for Data science
   - Linear algebra concepts
   - Probability
   - Statistics
   - Mathematical foundations useful in machine learning
  
-  # Resources
+  ### Resources
   - Python Data Science Handbook by Jake VanderPlas
   - Kaggle Learn
   - University coursework
   - Personal experiments and pracrice
  
-  # Current Goals
+  ### Current Goals
   - Build strong fundamentals in data science
   - Complete the Python Data Science Handbook
   - Participate in Kaggle competitions
